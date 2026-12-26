@@ -1,0 +1,12 @@
+{
+    "KPlugin": {
+        "Id": "desktopdragon",
+        "Name": "Desktop Dragon",
+        "Description": "A dragon flies freely and follows pointer movement on the desktop and panels",
+        "Category": "Appearance",
+        "EnabledByDefault": false,
+        "Version": "1.2.0",
+        "Icon": "preferences-desktop-effects"
+    },
+    "X-KDE-ConfigModule": "kwin_desktopdragon_config"
+}
