@@ -101,3 +101,9 @@ ctest --test-dir build --output-on-failure
 The tests cover motion, simulated pointer transitions, scene ordering, rendering, and saving and restoring settings. Live compositor behavior depends on your Plasma setup.
 
 To install your own build, disable the effect, close System Settings, and run `sudo cmake --install build`. Log out and back in before enabling it. The ZIP installer uses the prebuilt files in `plugins/` and `configs/`.
+
+## License and credits
+
+The original native KWin integration is licensed under the [MIT License](LICENSE). The dragon artwork originates from GifHaas's [original Flash dragon](https://www.deviantart.com/gifhaas/art/Dragon-8681899); the browser port is credited to Gerard Ferrandez. See [Third-party notices](THIRD_PARTY_NOTICES.md) for the matching CodePen example, upstream credits and license scope.
+
+The project license does not cover third-party dragon artwork, previews of it, or bundled plugins incorporating it. Redistribution permission for the artwork has not been verified. Please review the third-party notices before redistributing the package.
